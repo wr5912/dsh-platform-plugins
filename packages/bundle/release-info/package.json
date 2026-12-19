@@ -1,0 +1,24 @@
+{
+  "name": "@hep-platform/release-info",
+  "version": "0.1.0",
+  "description": "读取当前装载的平台发布包身份。",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/zh.json": "./locale/zh.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

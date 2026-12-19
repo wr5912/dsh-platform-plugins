@@ -1,0 +1,3 @@
+- insert:
+    - id: hep-platform-release-info
+      name: '@hep-platform/release-info'

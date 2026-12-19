@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Platform release information",
+    "description": "Reads the identity of the loaded platform release package."
+  }
+}
