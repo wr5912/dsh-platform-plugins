@@ -4,4 +4,4 @@
 
 [release-info](packages/bundle/release-info/package.json) 提供平台包身份读取服务。安装锁定依赖后在仓根运行 `pnpm test`。使用 `pnpm --filter @hep-platform/release-info pack --pack-destination <已分配的.tmp子目录>` 生成归档，在独立环境按公开入口验证安装与装载。
 
-七仓集成时，先在控制仓执行 `source ./tools/hep-env.sh --inherit`，再运行 `./tools/hep-lab check --id C-EXT-01`。发布按[仓库审查原则](https://github.com/wr5912/hep-lab/blob/feat/PLATFORM-quasi-production-20261122/REVIEW.md)核对来源提交、归档摘要与消费方。
+集成检查在控制仓加载 `source ./tools/hep-env.sh --inherit` 后执行 `./tools/hep-lab check --id C-EXT-01`。核对包来源、制品摘要和实际装载。
